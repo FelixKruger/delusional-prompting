@@ -10,7 +10,7 @@ From the repository root, run `python tests/check_release.py` (Python 3.9+; no d
 
 The release was prepared by applying the original skill to itself. It compared a single polished prompt, a portable skill and an automation harness, selecting the portable skill. The revision clarifies the difference between the user's direction (finish, improve, explore) and permission to execute, and makes the ambitious target change a concrete choice instead of adding scope.
 
-The fictional game, planning-tool, and engineering prompts were reviewed for preservation of baseline functionality, distinct alternatives, a falsifiable next milestone and explicit bounds. They are editorial examples, not blind independent agent evaluations or implemented product demos. Images are concepts, not screenshots. No claim is made that this skill improves model performance, that it activates automatically in every client, or that it yields a particular quantitative gain.
+The fictional game, planning-tool, and engineering prompts were reviewed for preservation of baseline functionality, distinct alternatives, a falsifiable next milestone and explicit bounds. They are editorial examples, not blind independent agent evaluations or implemented product demos. The original v1.1.0 release contained concept illustrations. The current README uses real Beaververse gameplay captures instead; see [screenshot provenance](references/beaververse-comparison.md). These historical builds are not a controlled comparison of prompts, and the accompanying prompts are reconstructions. No claim is made that this skill improves model performance, that it activates automatically in every client, or that it yields a particular quantitative gain.
 
 ## Suggested next evaluation
 

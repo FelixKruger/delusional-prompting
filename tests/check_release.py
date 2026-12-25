@@ -10,6 +10,8 @@ required = {
     "references/research.md", "references/review-checklist.md",
     "references/worked-example.md", "assets/island.jpg",
     "assets/product.jpg", "tests/check_release.py",
+    "assets/beaververse-before.jpg", "assets/nearly-town.jpg",
+    "assets/nearly-flume.jpg", "references/beaververse-comparison.md",
 }
 errors = []
 for item in sorted(required):
@@ -37,7 +39,7 @@ for path in sorted(root.rglob("*.md")):
             errors.append(f"{path.name}: broken link {link}")
     if re.search(r"[A-Za-z]:[\\/](?:Users|Documents)[\\/]", text):
         errors.append(f"{path.name}: machine-specific absolute path")
-for asset in ("island.jpg", "product.jpg"):
+for asset in ("island.jpg", "product.jpg", "beaververse-before.jpg", "nearly-town.jpg", "nearly-flume.jpg"):
     path = root / "assets" / asset
     if path.exists() and not path.read_bytes().startswith(b"\xff\xd8"):
         errors.append("Invalid JPEG: " + asset)

@@ -16,25 +16,33 @@ It works by combining five moves: recover reality, reframe the ambition, diverge
 
 ## What a better prompt changes
 
-**01 / A game worth exploring**
+**01 / From Beaververse to Nearly**
 
-![Two island concept illustrations: a plain low-poly landscape and a luminous world of ancient ruins](assets/island.jpg)
+Two real builds of the same evolving browser game: an early woodland lodge and the later town of Nearly.
 
-Before: "Make the island look epic."
+| November 4, 2026 · first playable prototype | December 25, 2026 · Nearly, local build |
+| :---: | :---: |
+| ![Early Beaververse: a simple low-poly beaver on a paved path between the lodge and stream](assets/beaververse-before.jpg) | ![Nearly: a beaver at the pond beneath a towering illuminated tree, waterfalls and a timber village](assets/nearly-town.jpg) |
 
-After: "Make the island remember what the player discovers. Use the existing light mechanic to reveal a route that changes how they understand the world. Prove the route works from a fresh start, not just in a trailer."
+**A conventional prompt, reconstructed for illustration:**
 
-[Read the full prompt and acceptance criteria](references/worked-example.md).
+> Build a charming playable 3D woodland gathering place. Let visitors walk around as beavers, meet by a campfire, cross the river and climb to a tree lodge. Use simple stylized models, warm colors and intuitive controls. Give the world a coherent look and make sure the multiplayer basics work.
+
+**A delusional prompt, reconstructed for illustration:**
+
+> What if a beaver town could feel like a place you'd dream about visiting, not a lobby with trees? Imagine an entire civilization built beneath a colossal tree the beavers have almost chewed through. The first minute should be unforgettable: ride a twisting water flume around the trunk, burst into the twilight above a lantern-lit settlement, then discover a pond where your tail creates ripples that launch other beavers. Make the character feel like an inhabitant, not a stand-in. Explore several ways to make the arrival and the first shared moment remarkable. Choose the strongest; build, play, observe, and refine until a fresh visitor can experience both without a walkthrough. Preserve movement, saves and reliable multiplayer; stop when the slice works end to end or the agreed budget is exhausted.
+
+![Actual Nearly gameplay: a beaver rides a wooden water flume past warmly lit buildings and the valley at twilight](assets/nearly-flume.jpg)
+
+These are real runtime screenshots, not generated concept art. The November capture predates the skill; the December capture is from a later local build, made with the project's browser play harness. The prompts are newly written approximations of the two approaches, not recovered historical transcripts. The project evolved through many iterations; this is a visual illustration of the ambition, **not an experiment isolating the effect of this skill**. [Screenshot provenance](references/beaververse-comparison.md) · [Beaververse source](https://github.com/FelixKruger/beaververse) · [Play Nearly](https://nearly.palm-oxygen.workers.dev)
 
 **02 / A tool worth coming back to**
-
-![Two planning interface concepts: generic task cards and a spatial map with a visible path](assets/product.jpg)
 
 Before: "Improve the dashboard design."
 
 After: "Make it possible to open the tool after a week away and immediately know what matters, why, and what to do next. Compare the dashboard against a spatial map and a single-step view. Preserve existing data; test whether a newcomer can resume without instructions."
 
-Both images are original AI-generated concept illustrations made for this README, not screenshots of implemented software or controlled comparisons of model performance. The prompts are examples, not evidence that the pictured outcomes were built.
+This is a fictional example, not an implemented result.
 
 **03 / An engineering ambition**
 
