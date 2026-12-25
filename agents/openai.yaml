@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delusional Prompting"
+  short_description: "Audacious prompts with real completion gates"
+  default_prompt: "Use $delusional-prompting to write an ambitious, evidence-driven next-iteration prompt for this project."
